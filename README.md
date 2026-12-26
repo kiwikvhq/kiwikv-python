@@ -5,10 +5,8 @@ A small client for [kiwikv](https://kiwikv.my.id), a key-value store with versio
 No dependencies. Python 3.9 or newer.
 
 ```sh
-pip install git+https://github.com/kiwikvhq/kiwikv-python
+pip install kiwikv
 ```
-
-The package isn't on PyPI yet. This installs the same `kiwikv` package from GitHub.
 
 ```python
 import os
@@ -132,7 +130,7 @@ Docs: https://kiwikv.my.id/docs · API reference: https://kiwikv.my.id/api-refer
 
 ## Example
 
-[examples/agent_memory.py](examples/agent_memory.py): notes for an AI agent, where a wrong one is taken back by restoring a version.
+[examples/agent_memory.py](https://github.com/kiwikvhq/kiwikv-python/blob/main/examples/agent_memory.py): notes for an AI agent, where a wrong one is taken back by restoring a version.
 
 ## Development
 
@@ -147,7 +145,7 @@ Bugs and ideas: https://github.com/kiwikvhq/kiwikv-python/issues
 ## Releasing
 
 1. Change the version in `pyproject.toml` and `src/kiwikv/_version.py`.
-2. Tag the commit (`v0.1.0`).
+2. Tag the commit (`v0.1.1`).
 3. For PyPI: `python -m build`, then `twine upload dist/*`.
 
 ## License

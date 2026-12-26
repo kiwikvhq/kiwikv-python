@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kiwikv"
-version = "0.1.0"
+version = "0.1.1"
 description = "Client for kiwikv: a key-value store with version history, expiring keys, counters and compare-and-swap."
 readme = "README.md"
 license = "MIT"
@@ -21,6 +21,11 @@ classifiers = [
 Homepage = "https://kiwikv.my.id/docs"
 Repository = "https://github.com/kiwikvhq/kiwikv-python"
 Issues = "https://github.com/kiwikvhq/kiwikv-python/issues"
+
+# The source archive records who built it; this keeps that to "root".
+[tool.distutils.sdist]
+owner = "root"
+group = "root"
 
 [tool.setuptools.packages.find]
 where = ["src"]
